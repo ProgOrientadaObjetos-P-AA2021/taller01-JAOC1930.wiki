@@ -13,10 +13,10 @@
 ![](https://github.com/ProgOrientadaObjetos-P-AA2021/taller01-JAOC1930/blob/main/3.jpg)
 ## Diagrama de objetos
 ### Un gráfico de instancias, incluyendo objetos y valores de datos. Un diagrama de objeto estático es una instancia de un diagrama de clase; muestra una instantánea del estado detallado de un sistema en un punto en el tiempo.
-
+![](https://github.com/ProgOrientadaObjetos-P-AA2021/taller01-JAOC1930/blob/main/4.png)
 ## Diagrama de paquetes
 ### Muestra los paquetes y las relaciones entre los paquetes.
-
+![](https://github.com/ProgOrientadaObjetos-P-AA2021/taller01-JAOC1930/blob/main/5.gif)
 ## Diagrama de perfiles
 ### Diagrama UML auxiliar que permite definir estereotipos personalizados, valores etiquetados y restricciones como un mecanismo de extensión ligero al estándar UML. Los perfiles permiten adaptar el metamodelo UML para diferentes plataformas o dominios.
 
