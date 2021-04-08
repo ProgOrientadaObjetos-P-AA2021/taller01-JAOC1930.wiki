@@ -34,3 +34,5 @@
 ## Diagrama de máquina de estados
 ### Se utiliza para modelar el comportamiento discreto a través de transiciones de estados finitos. Además de expresar el comportamiento de una parte del sistema, las máquinas de estado también se pueden usar para expresar el protocolo de uso de parte de un sistema.
 ![](https://github.com/ProgOrientadaObjetos-P-AA2021/taller01-JAOC1930/blob/main/10.gif)
+bibliografía:
+https://diagramasuml.com/
