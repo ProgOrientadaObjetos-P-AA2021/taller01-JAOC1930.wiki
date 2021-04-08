@@ -4,3 +4,8 @@
 ### A continuación se describirán los diagramas más comunes del UML y los conceptos que representan: 
 ## Diagrama de Clases
 ### Muestra la estructura del sistema, subsistema o componente utilizando clases con sus características, restricciones y relaciones: asociaciones, generalizaciones, dependencias, etc.
+
+### Muestra componentes y dependencias entre ellos. Este tipo de diagramas se utiliza para el desarrollo basado en componentes (CDB), para describir sistemas con arquitectura orientada a servicios (SOA).
+
+
+### 
